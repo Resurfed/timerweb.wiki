@@ -1,5 +1,3 @@
-
-# Installation
 # Methods
 ## `/maps/`
 ### Filters
@@ -7,5 +5,7 @@
 * name
 * author
 * difficulty
+
+# Installation
 
 
