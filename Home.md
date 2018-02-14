@@ -1,10 +1,10 @@
 # Methods
 ## `/maps/`
 ### Filters
-* id
-* name
-* author
-* difficulty
+* `id`
+* `name`
+* `author`
+* `difficulty`
 
 # Installation
 
