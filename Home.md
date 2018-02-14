@@ -1,10 +1,10 @@
 # Methods
 ## maps/
 ### Filters
-id
+    id
 
-name
+    name
 
-difficulty
+    difficulty
 
 
