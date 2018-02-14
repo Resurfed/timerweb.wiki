@@ -1,10 +1,8 @@
 # Methods
 ## `/maps/`
 ### Filters
-    id
-
-    name
-
-    difficulty
+* id
+* name
+* difficulty
 
 
