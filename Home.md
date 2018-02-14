@@ -1,5 +1,6 @@
 # Methods
 ## `/maps/`
+List the stored maps.
 ### Filters
 * `id`
 * `name`
