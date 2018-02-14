@@ -5,6 +5,12 @@
 * `name`
 * `author`
 * `difficulty`
+* `checkpoints`
+* `type`
+
+## `/players/`
+
+## `/times/`
 
 # Installation
 
