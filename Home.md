@@ -3,6 +3,7 @@
 ### Filters
 * id
 * name
+* author
 * difficulty
 
 
