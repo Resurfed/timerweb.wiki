@@ -1,5 +1,5 @@
 # Methods
-## maps/
+## `/maps/`
 ### Filters
     id
 
